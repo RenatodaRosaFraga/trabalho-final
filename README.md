@@ -6,9 +6,6 @@ Trabalho final de Desenvolvimento para Dispositivos Móveis (ADS - 5ª fase, 202
 
 Quem joga bastante acaba esquecendo o que já jogou e o que achou de cada jogo. O **Meus Jogos** é um catálogo pessoal: dá para cadastrar os jogos com gênero, ano, nota e uma descrição, consultar os detalhes e marcar os preferidos como favoritos.
 
-## Hardware sorteado
-
-> PREENCHER: informar qual hardware foi sorteado e como ele foi aplicado no app.
 
 ## Tecnologias
 
