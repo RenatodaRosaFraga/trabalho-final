@@ -1,0 +1,37 @@
+{
+  "jogos": [
+    {
+      "id": "1",
+      "titulo": "The Legend of Zelda: Breath of the Wild",
+      "genero": "Aventura",
+      "ano": 2017,
+      "nota": 9.8,
+      "descricao": "Mundo aberto enorme, dá pra explorar do jeito que quiser."
+    },
+    {
+      "id": "2",
+      "titulo": "Minecraft",
+      "genero": "Sobrevivência",
+      "ano": 2011,
+      "nota": 9,
+      "descricao": "Jogo de construir e sobreviver, ótimo pra jogar com amigos."
+    },
+    {
+      "titulo": "GTA",
+      "genero": "ACAO",
+      "ano": 2026,
+      "nota": 10,
+      "descricao": "JOGO TOP",
+      "id": "L8jGM226EZI"
+    },
+    {
+      "titulo": "vxcvx",
+      "genero": "cvxcv",
+      "ano": 2026,
+      "nota": 10,
+      "descricao": "xcvxc",
+      "id": "NMv41f8lIAo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
